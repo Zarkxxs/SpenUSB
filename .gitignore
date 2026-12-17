@@ -1,0 +1,17 @@
+build*/
+portable/
+release/
+*.exe
+*.AppImage
+*.zip
+*.csv
+*.log
+*.cfg
+*.tmp
+profiles.json
+penbench
+__pycache__/
+*.pyc
+.venv/
+.zig/
+.buildtools/

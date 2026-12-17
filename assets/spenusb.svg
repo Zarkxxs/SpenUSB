@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 210" width="1080" height="210" role="img" aria-labelledby="title">
+  <title id="title">SpenUSB · S Pen over USB</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop stop-color="#0c1822"/><stop offset="1" stop-color="#201e37"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0v26" fill="none" stroke="#8ceada" stroke-opacity=".17"/>
+    </pattern>
+    <linearGradient id="accent">
+      <stop stop-color="#69efd0"/><stop offset="1" stop-color="#b7a1ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="210" rx="22" fill="url(#bg)"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="55" y="106" font-size="76" font-weight="700" letter-spacing="-3" fill="#f6f9ff">Spen<tspan fill="#6ce7c9">USB</tspan></text>
+    <text x="60" y="151" font-size="21" letter-spacing="1" fill="#becadb">Samsung S Pen for Windows and Linux</text>
+  </g>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M1080 107h-50c-46 0-23 58-71 58h-20q-17 0-17-17v-40h-25" stroke="url(#accent)" stroke-width="4"/>
+    <rect x="608" y="22" width="289" height="166" rx="16" fill="#101724" stroke="#8794ac" stroke-width="2"/>
+    <rect x="620" y="34" width="265" height="142" rx="8" fill="url(#grid)"/>
+    <rect x="669" y="58" width="167" height="94" rx="3" stroke="#69efd0" stroke-width="2" fill="#69efd0" fill-opacity=".06"/>
+    <path d="M746 105h13m-6.5-6.5v13" stroke="#69efd0" stroke-width="2"/>
+    <path d="M680 138c13-65 47-78 36-32-12 50 47 42 74 12" stroke="url(#accent)" stroke-width="4"/>
+    <g transform="translate(790 118) rotate(48)">
+      <path d="M-9-26V-133a9 9 0 0 1 18 0v107L0 0Z" fill="#dadcf7" stroke="#101724" stroke-width="3"/>
+      <path d="M-8-26H8L0-3Z" fill="#af91ff"/><path d="M-4-59v19" stroke="#596479" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
