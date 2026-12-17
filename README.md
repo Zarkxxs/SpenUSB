@@ -20,6 +20,20 @@ Use a Samsung tablet as a wired graphics tablet. SpenUSB reads S Pen events over
 3. On Windows, extract the ZIP and open **SpenUSB.exe**. On Linux, [check the prerequisites](EXPERIMENTAL.md#linux) before launching the AppImage.
 4. Select **Test** or **Test USB**. Start with **Measure only** to check pen activity before controlling the cursor.
 
+## Live input and CSV logging
+
+For everyday gaming and writing, use **Live input** and leave **CSV off**. On Linux, leave **Measure only** unchecked.
+
+| Setting | What it does |
+| --- | --- |
+| **Live input** | Lets the S Pen control the cursor or draw using your selected profile. |
+| **Measure only** | Reads pen events without moving the cursor, clicking or drawing. |
+| **CSV on** (Windows) | Saves timing data for troubleshooting in both Live input and Measure only. |
+
+Choose these settings before connecting. On Windows, the button shows the current mode. Click it to switch between **Live input** and **Measure only**. If you're already connected, disconnect first.
+
+After a logged session, open **Profiles folder** to find `spen.csv`. It contains Android event timestamps, Windows arrival timestamps, processing times and the active mode for up to 250,000 reports. It excludes pen coordinates and screenshots. Each logged session with data replaces the previous file, so rename it first if you want to compare runs.
+
 ## Choose a profile
 
 **Gaming** maps pen hover to an absolute mouse position. Resize the active area, lock it to the display aspect ratio and leave tip clicks off if you use keyboard tapping.
