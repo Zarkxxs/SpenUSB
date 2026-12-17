@@ -78,7 +78,7 @@ enum class Stage {usb,metadata,pen,layout,permission,profile,detected,stream,end
 inline std::string report(const Hardware& h,Stage stage,bool received){
     static constexpr const char* codes[]={"usb-unavailable","metadata-unsupported","pen-undetected","layout-unsupported","access-denied","profile-error","probe-ok","stream","stream-ended","session-error"};
     std::ostringstream s;
-    s<<"SpenUSB experimental v2\r\nResult: "<<codes[int(stage)]<<"\r\n";
+    s<<"SpenUSB v0.1.0-experimental\r\nResult: "<<codes[int(stage)]<<"\r\n";
     if(std::regex_match(h.model,std::regex("SM-[XTP][0-9]{3}[A-Z]{0,2}")))s<<"Product family: "<<h.model<<"\r\n";
     if(!h.node.empty()){
         s<<"Axis spans: "<<h.x.span()<<" x "<<h.y.span()<<"\r\nPressure span: "<<h.force.span()

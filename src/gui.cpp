@@ -169,7 +169,7 @@ bool activateTablet(){
     return true;
 }
 void shareReport(){
-    std::string preview=lastReport+"\r\nCopy this text and open github.com/Zarkxxs/sPentoWin/issues?\r\n"
+    std::string preview=lastReport+"\r\nCopy this text and open github.com/Zarkxxs/SpenUSB/issues?\r\n"
         "GitHub issues may be public. Paste and submit only if you choose.\r\n"
         "Do not attach CSV files, raw ADB output or profiles.";
     if(MessageBoxA(win,preview.c_str(),"Review experimental compatibility report",MB_OKCANCEL|MB_DEFBUTTON2)!=IDOK)return;
@@ -181,8 +181,8 @@ void shareReport(){
     bool copied=EmptyClipboard()&&SetClipboardData(CF_TEXT,mem);
     CloseClipboard();
     if(!copied){GlobalFree(mem);throw std::runtime_error("Clipboard unavailable");}
-    if(INT_PTR(ShellExecuteW(win,L"open",L"https://github.com/Zarkxxs/sPentoWin/issues",nullptr,nullptr,SW_SHOWNORMAL))<=32)
-        throw std::runtime_error("Report copied. Open github.com/Zarkxxs/sPentoWin/issues manually.");
+    if(INT_PTR(ShellExecuteW(win,L"open",L"https://github.com/Zarkxxs/SpenUSB/issues",nullptr,nullptr,SW_SHOWNORMAL))<=32)
+        throw std::runtime_error("Report copied. Open github.com/Zarkxxs/SpenUSB/issues manually.");
 }
 void action(int id){
     if(id==Connect&&session.running()){stop();return;}

@@ -41,7 +41,7 @@ Gaming creates an absolute mouse, Writing a pressure-sensitive pen using [Linux 
 2. Select Measure only and connect. Hover in circles for ten seconds, draw on an empty page, vary pressure and lift away. Disconnect. Check the compatibility report for "Reports received: yes".
 3. If that passed, switch to live input in an empty workspace. Check all four corners and adjust rotation. Try a short line in a blank drawing document. Lift before switching profiles. Confirm that disconnect releases contact.
 4. Save separate areas, restart and verify that the right tablet and settings return. A change in the device's ADB serial creates a new profile pair.
-5. Choose **Share report** after disconnecting. Review the text. Confirmation puts the report on your clipboard and opens [GitHub issues](https://github.com/Zarkxxs/sPentoWin/issues). Paste into a new issue yourself. Add the host OS, which test failed and what you observed, only if comfortable. Keep the Linux app open until you paste. No automatic issue submission.
+5. Choose **Share report** after disconnecting. Review the text. Confirmation puts the report on your clipboard and opens [GitHub issues](https://github.com/Zarkxxs/SpenUSB/issues). Paste into a new issue yourself. Add the host OS, which test failed and what you observed, only if comfortable. Keep the Linux app open until you paste. No automatic issue submission.
 
 ## Privacy and support limits
 

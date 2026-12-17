@@ -1,7 +1,7 @@
 ![SpenUSB — Samsung S Pen for Windows and Linux](assets/spenusb.svg)
 
 <p align="center">
-  <a href="https://github.com/Zarkxxs/sPentoWin/releases/tag/v0.1.0-experimental"><strong>Download the experimental release</strong></a>
+  <a href="https://github.com/Zarkxxs/SpenUSB/releases/tag/v0.1.0-experimental"><strong>Download the experimental release</strong></a>
   &nbsp; · &nbsp; <a href="EXPERIMENTAL.md">Setup &amp; troubleshooting</a>
   &nbsp; · &nbsp; <a href="BUILD.md">Build from source</a>
 </p>
@@ -10,8 +10,8 @@ Use a Samsung tablet as a wired graphics tablet. SpenUSB reads S Pen events over
 
 | Platform | Download | Test status |
 | --- | --- | --- |
-| Windows x64 | [Portable ZIP](https://github.com/Zarkxxs/sPentoWin/releases/download/v0.1.0-experimental/SpenUSB-experimental-Windows-x64.zip) | Tested with a Galaxy Tab S9 FE (SM-X510) |
-| Linux x86-64 | [AppImage](https://github.com/Zarkxxs/sPentoWin/releases/download/v0.1.0-experimental/SpenUSB-experimental-x86_64.AppImage) | Cross-built and packaged. Desktop testing pending |
+| Windows x64 | [Portable ZIP](https://github.com/Zarkxxs/SpenUSB/releases/download/v0.1.0-experimental/SpenUSB-experimental-Windows-x64.zip) | Tested with a Galaxy Tab S9 FE (SM-X510) |
+| Linux x86-64 | [AppImage](https://github.com/Zarkxxs/SpenUSB/releases/download/v0.1.0-experimental/SpenUSB-experimental-x86_64.AppImage) | Cross-built and packaged. Desktop testing pending |
 
 ## Get started
 
@@ -32,6 +32,6 @@ Each tablet keeps its own pair of profiles. To see the mapped area on the tablet
 
 Other Samsung devices need a dedicated pen input device that ADB can read. See the [hardware measurements](BENCHMARKS.md) for what has been verified.
 
-Testing another model? Disconnect and select **Share report** to review the hardware summary. You decide whether to paste it into a [GitHub issue](https://github.com/Zarkxxs/sPentoWin/issues). Keep raw logs and profiles private.
+Testing another model? Disconnect and select **Share report** to review the hardware summary. You decide whether to paste it into a [GitHub issue](https://github.com/Zarkxxs/SpenUSB/issues). Keep raw logs and profiles private.
 
 [MIT license](LICENSE) · [Third-party notices](NOTICES.md)

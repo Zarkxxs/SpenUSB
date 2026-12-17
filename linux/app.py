@@ -13,7 +13,7 @@ from tkinter import messagebox
 import webbrowser
 
 ENGINE = Path(__file__).resolve().with_name("spen-linux")
-ISSUES = "https://github.com/Zarkxxs/sPentoWin/issues"
+ISSUES = "https://github.com/Zarkxxs/SpenUSB/issues"
 ROOT = Path(os.environ.get("XDG_CONFIG_HOME") or Path.home()/".config")/"SpenUSB"
 BASE, CARD, FG, ACCENT = "#10141d", "#20293a", "#e1eaf7", "#65e6c2"
 
@@ -308,7 +308,7 @@ class App:
             item=self.bus.get()
             if item[0]=="proc":self.proc=item[1]
             elif item[0]=="error":
-                self.report="SpenUSB experimental v2\nResult: usb-unavailable\n"
+                self.report="SpenUSB v0.1.0-experimental\nResult: usb-unavailable\n"
                 self.status.set("Check ADB and USB")
             elif item[0]=="done":
                 self.proc=None
@@ -366,7 +366,7 @@ class App:
             self.status.set("Stop or run Test USB first")
             return
         if messagebox.askokcancel("Review compatibility report",self.report+
-            "\nCopy and open github.com/Zarkxxs/sPentoWin/issues?\nIssues may be public. Paste only this report."):
+            "\nCopy and open github.com/Zarkxxs/SpenUSB/issues?\nIssues may be public. Paste only this report."):
             self.root.clipboard_clear()
             self.root.clipboard_append(self.report)
             webbrowser.open(ISSUES)
